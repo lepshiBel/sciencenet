@@ -28,3 +28,92 @@ Portal społecznościowy i repozytorium dla ludzi nauki zbudowane we **Vue 3**, 
    ```bash
    npm run build
    ```
+
+<!-- REPO-AUDITOR:START -->
+> Auto-updated by **RepoAuditor v3.0** on 2026-11-27.
+
+## Overview
+
+- **Primary Language:** Vue
+- **Repository Health:** Grade C (60/100)
+- **Total Scanned Files:** 30
+- **Lines of Code (LOC):** 6210
+- **Documentation / Comment Ratio:** 1.3%
+
+## Detected Tech Stack & Dependencies
+
+- **Tooling & Frameworks:** Node.js / npm, TypeScript, Vite, Vue
+- **Manifest Packages:** @types/node (24.19.2), @vitejs/plugin-vue (6.0.10), @vue/tsconfig (0.9.1), pinia (4.1.0), typescript (6.0.3), vite (8.3.6), vue (3.5.44), vue-router (5.5.1), vue-tsc (3.3.14)
+
+## Project Structure
+
+```text
+sciencenet/
+├── public/
+│   ├── _redirects
+│   └── favicon.svg
+├── src/
+│   ├── assets/
+│   │   └── main.css
+│   ├── components/
+│   │   ├── AppHeader.vue
+│   │   ├── AppIcon.vue
+│   │   ├── ArticleCard.vue
+│   │   ├── ArticleForm.vue
+│   │   ├── ArticleReaderModal.vue
+│   │   ├── CitationModal.vue
+│   │   ├── FieldFilterBar.vue
+│   │   ├── PopularArticlesSidebar.vue
+│   │   ├── RichTextRenderer.vue
+│   │   ├── ToastContainer.vue
+│   │   └── UserProfileSidebar.vue
+│   ├── data/
+│   │   └── mockArticles.ts
+│   ├── router/
+│   │   └── index.ts
+│   ├── stores/
+│   │   └── useArticleStore.ts
+│   ├── types/
+│   │   └── article.ts
+│   ├── views/
+│   │   ├── HomeView.vue
+│   │   └── SavedView.vue
+│   ├── App.vue
+│   └── main.ts
+├── .gitignore
+├── index.html
+├── package.json
+├── README.md
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
+```
+
+## Language Breakdown
+
+| Language | Files | Code Lines | Comment Lines | Share |
+| :--- | :---: | :---: | :---: | :---: |
+| Vue | 14 | 4889 | 54 | 78.7% |
+| TypeScript | 6 | 1054 | 24 | 17.0% |
+| CSS | 1 | 127 | 5 | 2.0% |
+| JSON | 4 | 66 | 0 | 1.1% |
+| Other | 3 | 32 | 0 | 0.5% |
+| Markdown | 1 | 23 | 0 | 0.4% |
+| HTML | 1 | 19 | 0 | 0.3% |
+
+## Key Modules & Largest Files
+
+- `src\components\ArticleReaderModal.vue` (Vue — 912 LOC)
+- `src\stores\useArticleStore.ts` (TypeScript — 702 LOC)
+- `src\components\ArticleForm.vue` (Vue — 629 LOC)
+- `src\components\PopularArticlesSidebar.vue` (Vue — 494 LOC)
+- `src\components\ArticleCard.vue` (Vue — 467 LOC)
+
+## Quick Start
+
+```bash
+npm install
+npm run dev
+```
+<!-- REPO-AUDITOR:END -->
